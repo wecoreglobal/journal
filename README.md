@@ -1,8 +1,6 @@
-# Order Flow Trading Journal
+# Trading Journal
 
 A simple browser-based trading journal for recording:
-- ID Candle Entry
-- Absorption Entry
 - Buy / Sell direction
 - Entry and exit prices, lot size, and P/L
 - Notes and lessons learned
